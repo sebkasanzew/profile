@@ -57,7 +57,7 @@
 		"turbo": "2.11.17",
 		"typescript": "npm:@typescript/typescript6@6.0.2",
 		"typescript-eslint": "8.76.0",
-		"vercel": "69.5.1"
+		"vercel": "69.6.0"
 	},
 	"engines": {
 		"node": "20.x || 22.x || 24.x || 26.x"
