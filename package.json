@@ -54,7 +54,7 @@
 		"postcss": "8.5.35",
 		"prettier": "3.10.3",
 		"tailwindcss": "4.3.5",
-		"turbo": "2.11.18",
+		"turbo": "2.11.19",
 		"typescript": "npm:@typescript/typescript6@6.0.2",
 		"typescript-eslint": "8.79.0",
 		"vercel": "69.12.0"
